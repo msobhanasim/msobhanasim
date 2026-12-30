@@ -1,48 +1,73 @@
-<a href="https://sobhanasim.dev"><img src="assets/header.svg" width="100%" alt="Sobhan Asim, Lead iOS Engineer in Dubai"></a>
+<a href="https://sobhanasim.dev"><img src="assets/header.svg" width="100%" alt="Sobhan Asim, lead iOS engineer in Dubai"></a>
 
-**Problem solver at heart. Software engineer by trade. Perfectly imperfect.**
+<p align="center">
+<b>Problem solver at heart. Software engineer by trade. Perfectly imperfect.</b><br><br>
+<a href="https://sobhanasim.dev"><img src="assets/btn-portfolio.svg" height="44" alt="Play with my apps"></a>
+<a href="https://www.linkedin.com/in/sobhanasim"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>
+<a href="mailto:msobhanasim@gmail.com"><img src="assets/btn-email.svg" height="44" alt="Email me"></a>
+</p>
 
-I'm a software engineer in Dubai, leading iOS and mobile work. I have more than seven years of production work behind me, as a team lead, a full-time engineer and a contractor, mostly on video, social and fintech products. iOS is where I've gone deepest, and I get productive in a new stack quickly. I've shipped over 10 apps as the only iOS developer. Right now I lead mobile at [Reab](https://apps.apple.com/ae/app/reab/id6739812077), where I'm moving a video-first social app from Flutter to native Swift.
+### Apps I've built
 
-**[Portfolio, with playable demos](https://sobhanasim.dev)** · [LinkedIn](https://www.linkedin.com/in/sobhanasim) · [Email](mailto:msobhanasim@gmail.com)
+<p align="center">
+<a href="https://apps.apple.com/ae/app/reab/id6739812077"><img src="assets/app-reab.svg" width="49%" alt="Reab: video, chat, wallet and mini apps"></a>
+<a href="https://sobhanasim.dev"><img src="assets/app-etera.svg" width="49%" alt="Etera: ask for a trip in chat, then book it there"></a>
+<a href="https://mena.entrepreneur.com/growth-strategies/having-claimed-the-top-spot-in-the-ios-app-stores-uae/469849"><img src="assets/app-vurse.svg" width="49%" alt="Vurse: number 1 in the UAE, ahead of TikTok"></a>
+<a href="https://apps.apple.com/us/app/topfan-sports-news-insights/id1633475437"><img src="assets/app-topfan.svg" width="49%" alt="TopFan: quizzes for sports fans, in the Fan Play section"></a>
+<a href="https://apps.apple.com/ae/app/astrautm-drolo/id6445886177"><img src="assets/app-astrautm.svg" width="49%" alt="AstraUTM: drone route planning and airspace requests"></a>
+<a href="https://sobhanasim.dev/#work"><img src="assets/app-zon.svg" width="49%" alt="Zon.ae: shopping and seller apps for a UAE marketplace"></a>
+</p>
 
-### Results I'm proud of
+### Faster and lighter
 
-| | Before | After |
-|---|---:|---:|
-| Time to first video frame, Reab (median) | 90 ms | **3 ms** |
-| Worst scroll hitch, Reab | 2,050 ms | **33 ms** |
-| Video feed memory, Reab | 400+ MB | **65 MB** |
-| Build size, Etera | 152 MB | **47 MB** |
+<img src="assets/results.svg" width="100%" alt="Before and after. Video starts in 3 ms, was 90 ms. Worst scroll hitch 33 ms, was 2,050 ms. Feed memory 65 MB, was over 400 MB. App build size 47 MB, was 152 MB.">
 
-### Apps, newest first
+Build size is from Etera. The other three are from Reab.
 
-- **Reab:** video-first social app with a wallet and mini apps. I built the video feed and player, and a Socket.IO chat with typing, presence, read receipts, reactions, voice notes and disappearing messages.
-- **Etera:** AI travel concierge. I built the Flights and Hotels sections and a chat that takes travel requests in natural language.
-- **Vurse:** short-video app that took [first place in the UAE's Entertainment and Top Free charts](https://mena.entrepreneur.com/growth-strategies/having-claimed-the-top-spot-in-the-ios-app-stores-uae/469849) two days after its iOS launch in February 2024, ahead of TikTok. It grew to about 500K daily active users. I built much of its VS and Guessing screens and led its Web3 features: wallet sign-in, an NFT profile people mint and level up, and XP to $VURSE.
-- **Takes, now [TopFan](https://apps.apple.com/us/app/topfan-sports-news-insights/id1633475437):** contributor to the iOS app of this social sports platform. I built its extended Fan Play section.
-- **AstraUTM:** boustrophedon (S-path) coverage planning for drones, live ADS-B traffic on the map and DJI flight control. I worked on both the Drolo and LAANC apps, and helped the team earn the company its LAANC certification.
-- **Zon.ae and Zon Seller:** shopping and seller apps for a UAE e-commerce marketplace.
-- **Earlier and freelance:** Aux Tunes, GT Road FM, Blatini, Clout, Drawsome, Mindset, A2i, Treatchu, Matrix Logistics, Smart Diagnostics and Smart Tubewell. Upwork clients rated my four 2022 contracts 5 out of 5.
+### Open one
 
-### Fintech
+<details>
+<summary><b>What I did on each app</b></summary>
+<br>
 
-- **Reab Wallet:** in-app wallet and a mini-apps framework for bill payments, mobile top up and eSIM, with Stripe, Apple Pay and StoreKit.
-- **VurseX Crypto:** AI trading app built in under 5 months, never released. Trades are placed in plain language on Hyperliquid DEX and signed on the device with an EVM wallet. Supports 300+ pairs.
+- **Reab:** lead the move from Flutter to native Swift, and built the video feed and real-time chat.
+- **Etera:** built the Flights and Hotels sections and the AI chat.
+- **Vurse:** built the VS and Guessing screens and led the Web3 features. It grew to about 500K daily users.
+- **TopFan (was Takes):** contributor, built the extended Fan Play section.
+- **AstraUTM:** worked on Drolo and LAANC, and helped the team earn its LAANC certification.
+- **Zon.ae:** built features for the shopping and seller apps.
 
-### Code to look at
+</details>
 
-- **[EteraCodingChallenge](https://github.com/msobhanasim/EteraCodingChallenge)**: SwiftUI map results with a three-position bottom sheet, MVVM and injected services.
-- **[Speedometer](https://github.com/msobhanasim/Speedometer)**: animated SwiftUI gauge with an uneven scale.
-- **[Collapseable-Text-View](https://github.com/msobhanasim/Collapseable-Text-View)**: View More / View Less that appears only when text is cut off.
-- **[Bmble-App-Home-Design](https://github.com/msobhanasim/Bmble-App-Home-Design)**: Bumble-style card swiping in UIKit.
+<details>
+<summary><b>Wallets and crypto</b></summary>
+<br>
+
+- **Reab Wallet:** bill payments, mobile top up and eSIM, with Stripe, Apple Pay and StoreKit.
+- **VurseX Crypto:** an AI trading app where you trade in plain language and sign on your phone. Never released.
+
+</details>
+
+<details>
+<summary><b>Code you can read</b></summary>
+<br>
+
+- [Map results sheet](https://github.com/msobhanasim/EteraCodingChallenge) in SwiftUI
+- [Speedometer](https://github.com/msobhanasim/Speedometer) with an uneven scale, in SwiftUI
+- [Collapsible text](https://github.com/msobhanasim/Collapseable-Text-View) with View More and View Less
+- [Card swiping](https://github.com/msobhanasim/Bmble-App-Home-Design) in the style of Bumble, in UIKit
 
 Most of my production work is in private company repositories.
 
-### What I use
+</details>
 
-**Apps:** Swift, SwiftUI, UIKit, Combine, async/await  
-**Video:** AVFoundation, VideoToolbox, HLS, H.265  
-**Fintech:** Apple Pay, Stripe, StoreKit, EVM wallets, Keychain  
-**AI:** OpenAI API, tool calling, on-device Vision, MCP, Claude Code  
+<details>
+<summary><b>What I use</b></summary>
+<br>
+
+**Apps:** Swift, SwiftUI, UIKit, Combine, async/await<br>
+**AI:** OpenAI API, tool calling, on-device Vision, MCP, Claude Code<br>
+**Video:** AVFoundation, VideoToolbox, HLS, H.265<br>
 **Shipping:** Instruments, Sentry, GitHub Actions, TestFlight
+
+</details>

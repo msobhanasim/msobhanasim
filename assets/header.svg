@@ -3,9 +3,9 @@
 <defs><clipPath id="s"><rect x="912" y="34" width="176" height="340" rx="26"/></clipPath><clipPath id="c"><rect width="1200" height="340" rx="22"/></clipPath></defs>
 <g clip-path="url(#c)"><rect width="1200" height="340" fill="#0a0a0a"/>
 <text x="60" y="158" font-size="104" font-weight="800" letter-spacing="-4" fill="#fff">Sobhan Asim</text>
-<text x="64" y="214" font-size="31" font-weight="600" fill="#fff">Lead iOS engineer in Dubai</text>
-<text x="64" y="256" font-size="25" fill="#fff">Video, fintech and AI apps in Swift, built to be fast</text>
-<path d="M920 60h200v300H920z" fill="#4fc3fb"/><rect x="900" y="22" width="200" height="400" rx="38" fill="#000" stroke="#8a8a8a" stroke-width="3"/>
+<rect x="60" y="184" width="436" height="50" rx="12" fill="#c8ff3d"/><text x="78" y="219" font-size="31" font-weight="700" fill="#0a0a0a">Lead iOS engineer in Dubai</text>
+<text x="64" y="280" font-size="25" fill="#fff">Video, fintech and AI apps in Swift, built to be fast</text>
+<path d="M920 60h200v300H920z" fill="#c8ff3d"/><rect x="900" y="22" width="200" height="400" rx="38" fill="#000" stroke="#8a8a8a" stroke-width="3"/>
 <g clip-path="url(#s)"><g class="f">
 <g><path d="M912 34h176v300H912z" fill="#4fc3fb"/><circle class="b" cx="1036" cy="128" r="36" fill="#ffffff"/><path d="M912 220v-28h16v-32h16v44h12v-60h14v60h8v-90l5-40 5 40v90h14v-46h18v36h12v-56h20v44h20v40z" fill="#0b2f3f"/><path d="M912 220h176v120H912z" fill="#2f9bf5"/><path d="M912 250q80-46 176 14v80H912z" fill="#0d3f94"/></g>
 <g transform="translate(0 300)"><path d="M912 34h176v300H912z" fill="#4a29b8"/><g class="b"><path d="M930 176q8-14 24-14l90-2q24 2 32 12-10 10-32 11l-88 2q-22-1-26-9z" fill="#fff6f1"/><path d="M944 164l-14-28h16l22 27z" fill="#230b06"/><path d="M984 176l-28 42h18l46-43z" fill="#e9e3ff"/></g><path d="M912 270q88-30 176 0v70H912z" fill="#24125f"/></g>
