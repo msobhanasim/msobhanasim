@@ -2,7 +2,7 @@
 
 <p align="center">
 <b>Problem solver at heart. Software engineer by trade. Perfectly imperfect.</b><br><br>
-<a href="https://sobhanasim.dev"><img src="assets/btn-portfolio.svg" height="44" alt="Play with my apps"></a>
+<a href="https://sobhanasim.dev"><img src="assets/btn-portfolio.svg" height="44" alt="View my portfolio"></a>
 <a href="https://www.linkedin.com/in/sobhanasim"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>
 <a href="mailto:msobhanasim@gmail.com"><img src="assets/btn-email.svg" height="44" alt="Email me"></a>
 </p>
